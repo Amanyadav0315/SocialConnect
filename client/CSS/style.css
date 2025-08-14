@@ -1,0 +1,312 @@
+
+body{
+	height: 100%;
+	margin:0px;
+	padding:0px;
+	font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+	background: linear-gradient(180deg,#eef2f7 0%, #e9eef2 100%);
+}
+
+.wrapper
+{
+	margin: 0 auto;
+	width: 960px;
+	height: 100%;
+}
+
+/*========HEADER SECTION ===========*/
+
+.header
+{
+	width: 100%;
+	height: 80px;
+	background: linear-gradient(90deg,#00a39a 0%, #22c1b3 100%);
+	box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+
+.logoletter
+{
+	margin-top:7px;
+	margin-bottom:5px;
+
+}
+
+
+.loginuser { display:none; }
+
+#login tr td .inputtext 
+{
+	border: 1px solid rgba(255,255,255,0.5);
+	background: rgba(255,255,255,0.9);
+	width: 170px;
+	height: 32px;
+	border-radius: 8px;
+	padding: 0 10px;
+	outline: 0;
+}
+
+#login tr td .inputtext:focus
+{
+	box-shadow: 0 0 0 3px rgba(0,150,136,0.25);
+	border-color: #bfe7e3;
+}
+
+#login tr td 
+{
+	border: 0px;
+	padding: 0px;
+	padding-left: 8px;
+}
+
+#logpassword
+{
+	font-size: 15px;
+}
+
+#loginbutton
+{
+	border: 0px;
+	background: linear-gradient(90deg,#22c1b3 0%, #00bfa5 100%);
+	height: 34px;
+	color:white;
+	font-size:14px;
+	padding: 0 16px;
+	border-radius: 999px;
+	box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+	cursor: pointer;
+}
+
+#loginbutton:hover
+{
+	opacity: .95;
+}
+
+#loginbutton:active
+{
+	transform: translateY(1px);
+	box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+/*==========MAIN SECTION ========*/
+
+.main
+{
+	
+	width: 100%;
+	height: 100%;
+	background: transparent;
+	padding-bottom: 7%;
+	clear: right;
+}
+
+.logopic
+{
+	position: relative;
+	margin-top: 8%;
+	width: 440px;
+	height: 340px;
+	opacity: 1.0;
+	filter: drop-shadow(0 14px 24px rgba(0,0,0,0.1));
+	transition: opacity 0.6s ease-in-out;
+}
+
+.logopic:hover
+{
+	opacity: 0.5;
+}
+
+.signup { display:none; }
+
+.auth-container { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+.brand-pane h2 { margin: 16px 0 6px 0; font-size: 32px; font-weight: 800; }
+.brand-pane p { margin: 0; color: #5b6871; }
+.auth-card { background: #fff; border-radius: 16px; box-shadow: 0 16px 32px rgba(0,0,0,0.12); padding: 18px 20px 24px 20px; }
+.tab-switch { display: grid; grid-template-columns: 1fr 1fr; background: #eef2f7; border-radius: 12px; padding: 4px; margin-bottom: 14px; }
+.tab-switch button { border:0; background: transparent; padding: 8px 10px; border-radius: 10px; cursor: pointer; font-weight: 700; color: #4b5a63; }
+.tab-switch button.active { background: #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.08); color: #0e3b36; }
+.auth-form { display: grid; gap: 10px; }
+.auth-form label { font-size: 13px; color: #3c4950; font-weight: 600; }
+.auth-form .inputtext, .auth-form .inputtext2, .auth-form select { height: 44px; border-radius: 12px; border:1px solid #d7dee6; padding: 0 12px; outline: 0; font-size: 15px; }
+.auth-form .inputtext:focus, .auth-form .inputtext2:focus, .auth-form select:focus { box-shadow: 0 0 0 3px rgba(0,150,136,0.15); border-color: #bfe7e3; }
+/* uniform placeholder styling */
+.auth-form .inputtext::placeholder, .auth-form .inputtext2::placeholder { color: #8a98a6; opacity: 1; font-size: 15px; }
+.auth-form .inputtext::-ms-input-placeholder, .auth-form .inputtext2::-ms-input-placeholder { color: #8a98a6; font-size: 15px; }
+.auth-form .inputtext:-ms-input-placeholder, .auth-form .inputtext2:-ms-input-placeholder { color: #8a98a6; font-size: 15px; }
+.auth-form .form-row { display: flex; align-items: center; justify-content: space-between; margin-top: 6px; }
+.auth-form .forgot-link { text-decoration: none; font-size: 12px; color: #00a39a; }
+.auth-form #loginbutton, .auth-form #joinnowbttn { border:0; height: 42px; padding: 0 16px; color: white; background: linear-gradient(90deg,#22c1b3 0%, #00bfa5 100%); border-radius: 999px; box-shadow: 0 10px 18px rgba(0,0,0,0.12); cursor: pointer; }
+.auth-form #loginbutton:hover, .auth-form #joinnowbttn:hover { opacity: .95; }
+.auth-form #loginbutton:active, .auth-form #joinnowbttn:active { transform: translateY(1px); box-shadow: 0 6px 12px rgba(0,0,0,0.16); }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+.radio-group { display: grid; gap: 6px; }
+
+@media (max-width: 1024px) {
+	.wrapper { width: 92%; }
+	.auth-container { grid-template-columns: 1fr; gap: 24px; }
+	.brand-pane { text-align: center; }
+}
+
+
+.signup h1 /*---- SIGNUP HEADING --*/
+{
+	font-size: 38px;
+	margin: 0px;
+	padding-top: 10px;
+	padding-bottom: 16px;
+	font-weight: 800;
+	letter-spacing: .4px;
+}
+
+.signup .inputtext2
+{
+	width: 280px;
+	height: 36px;
+	font-size: 16px;
+	border-radius: 10px;
+	border: 1px solid #d7dee6;
+	padding: 0 12px;
+	outline: 0;
+}
+
+.signup .inputtext2:focus
+{
+	box-shadow: 0 0 0 3px rgba(0,150,136,0.15);
+	border-color: #bfe7e3;
+}
+
+#signuptable tr td
+{
+	padding-bottom: 12px;
+	padding-right: 12px;
+	text-align: right;
+}
+
+#pwd
+{
+	font-size:15px;
+}
+
+#signuptable #fm td
+{
+	text-align: left;
+}
+
+#signuptable tr #dob
+{
+	text-align: left;
+}
+
+#signuptable tr #dob select
+{
+	padding: 0px;
+	margin: 0px -4px;
+	border:1px solid #d7dee6;
+	height: 36px;
+	border-radius: 8px;
+	font-size: 14px;
+}
+
+#joinnowbttn /*---JOING NOW BUTTON ---*/
+{
+
+	border:0px;
+	width: 100%;
+	height: 42px;
+	font-size: 17px;
+	background: linear-gradient(90deg,#22c1b3 0%, #00bfa5 100%);
+	color:white;
+	box-shadow: 0 10px 18px rgba(0,0,0,0.12);
+	border-radius: 999px;
+	cursor: pointer;
+}
+
+#joinnowbttn:hover
+{
+	opacity: .95;
+}
+
+#joinnowbttn:active
+{
+	transform: translateY(1px);
+	box-shadow: 0 6px 12px rgba(0,0,0,0.16);
+}
+
+#joinbut
+{
+	height: 130px;
+}
+
+
+/*====== FOOTER ===========*/
+
+.footer
+{
+	/*height: 40px;*/
+}
+
+.foot
+{
+	background-color: white;
+	text-align: center;
+}
+
+
+.foot ul
+{
+	padding: 5px;
+	list-style-type: none;
+	text-align: center;
+	margin: 10px;
+	border-radius: 5px;
+}
+
+.foot ul li
+{
+	display: inline;
+}
+
+.foot ul li a
+{
+	text-decoration: none;
+	padding: 10px;
+	color: #615D5E;
+	font-size: 16px;
+}
+
+.foot ul li a:hover
+{
+	color: #009688;
+	font-size: 17px;
+}
+
+.foot p
+{
+	color: #666666;
+	text-align: center;
+	padding-bottom: 2%;
+	padding-top: 8px;
+	font-size: 14px;
+}
+
+.logoletter:hover
+{
+	animation: shake 0.5s;
+	animation-iteration-count: infinite;
+}
+
+@keyframes shake {
+    0% { transform: translate(1px, 1px) rotate(0deg); }
+    10% { transform: translate(-1px, -2px) rotate(-1deg); }
+    20% { transform: translate(-3px, 0px) rotate(1deg); }
+    30% { transform: translate(3px, 2px) rotate(0deg); }
+    40% { transform: translate(1px, -1px) rotate(1deg); }
+    50% { transform: translate(-1px, 2px) rotate(-1deg); }
+    60% { transform: translate(-3px, 1px) rotate(0deg); }
+    70% { transform: translate(3px, 1px) rotate(-1deg); }
+    80% { transform: translate(-1px, -1px) rotate(1deg); }
+    90% { transform: translate(1px, 2px) rotate(0deg); }
+    100% { transform: translate(1px, -2px) rotate(-1deg); }
+}
